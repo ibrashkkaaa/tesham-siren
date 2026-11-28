@@ -1,11 +1,11 @@
-const CACHE_NAME = "tesham-siren-v1";
+const CACHE_NAME = "tesham-siren-v2";
 const BASE = new URL("./", self.registration.scope);
 const CORE_FILES = [
   BASE.href,
   new URL("index.html", BASE).href,
   new URL("manifest.webmanifest", BASE).href,
-  new URL("icons/icon-192.png", BASE).href,
-  new URL("icons/icon-512.png", BASE).href
+  new URL("Icons/icon-192.png", BASE).href,
+  new URL("Icons/icon-512.png", BASE).href
 ];
 
 self.addEventListener("install", (event) => {
