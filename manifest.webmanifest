@@ -1,27 +1,21 @@
 {
-  "id": "./",
   "name": "TESHAM — Siren Control",
   "short_name": "TESHAM",
-  "description": "Электронный пульт управления звуковыми системами и спецсигналами.",
-  "lang": "ru",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
   "background_color": "#080b0a",
   "theme_color": "#080b0a",
   "icons": [
     {
       "src": "Icons/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
       "src": "Icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     }
   ]
 }
