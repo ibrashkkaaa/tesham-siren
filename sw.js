@@ -1,4 +1,4 @@
-const CACHE = "tesham-siren-fixed-v3";
+const CACHE = "tesham-siren-fixed-v4";
 const APP_SHELL = ["./", "./index.html", "./manifest.webmanifest"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(APP_SHELL)));
